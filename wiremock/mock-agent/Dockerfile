@@ -1,4 +1,4 @@
-FROM wiremock/wiremock:3.13.2
+FROM wiremock/wiremock:3.13.3
 
 COPY mappings /home/wiremock/mappings
 
