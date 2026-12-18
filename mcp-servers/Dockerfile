@@ -3,7 +3,7 @@ FROM python:3.15-slim-trixie
 WORKDIR /app
 
 # Install uv
-COPY --from=ghcr.io/astral-sh/uv:0.13 /uv /bin/uv
+COPY --from=ghcr.io/astral-sh/uv:0.14 /uv /bin/uv
 
 # Install dependencies
 COPY pyproject.toml uv.lock ./
